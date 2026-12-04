@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-04 06:09",
+ "updated": "2026-12-04 19:48",
  "fx": {
-  "USD": 1326.2599,
-  "JPY": 8.2424,
-  "CNY": 198.9654,
-  "EUR": 1440.9222,
-  "GBP": 1727.1157
+  "USD": 1319.2612,
+  "JPY": 8.2345,
+  "CNY": 198.5309,
+  "EUR": 1428.5714,
+  "GBP": 1712.3288
  },
  "quotes": {
   "AAPL": {
@@ -21,7 +21,7 @@
    "src": "yahoo"
   },
   "CRYPTO:BTC": {
-   "price": 71189000.0,
+   "price": 70010000.0,
    "currency": "KRW",
    "asOf": "2026-12-04",
    "src": "upbit"
@@ -33,19 +33,19 @@
    "src": "yahoo"
   },
   "BRK-A": {
-   "price": 862111.6,
+   "price": 862800.0,
    "currency": "USD",
    "asOf": "2026-12-04",
    "src": "yahoo"
   },
   "NKE": {
-   "price": 36.05,
+   "price": 36.07,
    "currency": "USD",
    "asOf": "2026-12-04",
    "src": "yahoo"
   },
   "BMNU": {
-   "price": 4.27,
+   "price": 4.29,
    "currency": "USD",
    "asOf": "2026-12-04",
    "src": "yahoo"
