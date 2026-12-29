@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28 10:39",
+ "updated": "2026-12-29 12:58",
  "fx": {
-  "USD": 1333.3333,
-  "JPY": 8.2447,
-  "CNY": 199.561,
-  "EUR": 1428.5714,
-  "GBP": 1706.4846
+  "USD": 1338.6881,
+  "JPY": 8.2307,
+  "CNY": 199.6805,
+  "EUR": 1430.6152,
+  "GBP": 1709.4017
  },
  "quotes": {
   "AAPL": {
@@ -15,51 +15,51 @@
    "src": "yahoo"
   },
   "QQQ": {
-   "price": 680.84,
+   "price": 678.67,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "CRYPTO:BTC": {
-   "price": 66004000.0,
+   "price": 66038000.0,
    "currency": "KRW",
-   "asOf": "2026-12-28",
+   "asOf": "2026-12-29",
    "src": "upbit"
   },
   "TSLA": {
-   "price": 393.52,
+   "price": 385.83,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "BRK-A": {
-   "price": 882000.0,
+   "price": 884805.0,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "NKE": {
-   "price": 33.29,
+   "price": 33.69,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "BMNU": {
-   "price": 4.33,
+   "price": 4.08,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "NVDA": {
-   "price": 141.83,
+   "price": 141.85,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   },
   "NVDL": {
    "price": 11.67,
    "currency": "USD",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "src": "yahoo"
   }
  }
