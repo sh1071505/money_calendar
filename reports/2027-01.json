@@ -1,0 +1,237 @@
+{
+ "month": "2027-01",
+ "period": "2026-12",
+ "generated": "2027-01-01T07:40:00+09:00",
+ "headline": "12월엔 연준이 기준금리를 4.00~4.25%로 올리고 2027년 두 차례 추가 인상을 예고했고, ECB·일본은행도 줄줄이 금리를 올렸어요. 미국 10년물 국채금리는 연말 5.21%로 마감했고, 비트코인은 12월 5일 4만 832달러까지 밀린 뒤 4만 8천 달러대에서 해를 넘겼어요. 원/달러 환율은 ECB 기준 1,335원에서 1,328원으로 소폭 내려왔어요.",
+ "fx": {
+  "asOf": "2026-12-31",
+  "source": "ECB 기준환율 (리투아니아 중앙은행 게재본, 12/31 고시 · 1/1 휴일로 직전 영업일 기준)",
+  "rates": {
+   "USD": 1328.35,
+   "JPY": 8.1695,
+   "CNY": 199.26,
+   "EUR": 1406.06,
+   "GBP": 1687.95
+  },
+  "prev": {
+   "asOf": "2026-11-27",
+   "rates": {
+    "EUR": 1462.65,
+    "USD": 1334.9
+   }
+  }
+ },
+ "news": {
+  "country": {
+   "미국": [
+    {
+     "title": "美 11월 고용 6천 명 감소 '쇼크'",
+     "summary": "미국 11월 비농업 일자리가 6천 개 줄어 예상치(9만 개 증가)를 크게 밑돌았고, 9월·10월 수치도 하향 수정됐어요. 다만 실업률은 4.0%로 예상(4.1%)보다 낮았고 시간당 임금은 1년 전보다 3% 올랐어요. 고용이 꺾였는데도 발표 직후 12월 0.25%p 인상 확률(CME FedWatch)은 96.9%였어요.",
+     "source": "Fox Business",
+     "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "연준, 기준금리 4.00~4.25%로 인상",
+     "summary": "연준이 12월 9일 기준금리를 0.25%p 올려 4.00~4.25%로 정했고, 투표는 12대 0 만장일치였어요. 성명은 '인플레이션이 여전히 높다'고 밝혔고, 2027년에도 두 차례 추가 인상을 예상했어요. 금리 인상 기조가 이어지는 만큼 미국 성장주와 달러 대출 금리 흐름을 계속 지켜보세요.",
+     "source": "Federal Reserve",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "美 11월 CPI 전월比 0.1% 하락, 연 3.7%는 그대로",
+     "summary": "미국 11월 소비자물가가 휘발유 가격이 9% 가까이 내린 영향으로 한 달 새 0.1% 떨어졌어요. 하지만 1년 전보다는 3.7% 올라 여전히 높고, 근원물가 상승률은 2.9%였어요. 이코노미스트들은 1월 FOMC에서도 추가 인상 가능성이 높다고 봤어요.",
+     "source": "CBS News",
+     "url": "https://cbsnews.com/news/cpi-report-inflation-november-2026",
+     "date": "2026-12-10"
+    }
+   ],
+   "한국": [
+    {
+     "title": "11월 수출 1,216억 달러, 연간 1조 달러 첫 돌파",
+     "summary": "11월 수출이 1,216억 달러로 1년 전(610억 달러)의 두 배 가까이로 늘었어요. 반도체 수출이 629억 8천만 달러로 259% 급증했고, 무역수지는 486억 1천만 달러 흑자였어요. 1~11월 누적 수출은 처음으로 1조 달러를 넘었어요.",
+     "source": "The Korea Times (연합뉴스)",
+     "url": "https://koreatimes.co.kr/economy/20261201/koreas-monthly-exports-hit-1216-bil-in-november-on-record-chip-sales",
+     "date": "2026-12-01"
+    },
+    {
+     "title": "11월 소비자물가 2.7%↑, 석유류는 11.1% 올라",
+     "summary": "11월 소비자물가가 1년 전보다 2.7% 올라 10월(2.8%)보다 조금 낮아졌어요. 석유류가 11.1% 올라 물가를 0.44%p 끌어올렸고, 농축수산물은 2.4% 내렸어요. 근원물가는 2.9%로 여전히 높아 한은의 긴축 기조가 쉽게 풀리긴 어려워 보여요.",
+     "source": "The Korea Times",
+     "url": "https://www.koreatimes.co.kr/economy/20261202/consumer-prices-up-27-in-nov-remain-in-2-range-for-3rd-month",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "코스피, 사상 최대 랠리 뒤 급반전한 2026년",
+     "summary": "코스피는 1월 2일 4,224.53으로 출발해 상반기에만 101.4% 오르며 6월 19일 장중 9,385.59까지 갔어요. 하지만 이후 급락해 11월 23일 장중 4,586.80까지 밀렸고, 12월엔 5,000선 부근에서 움직였어요. 12월 하루 평균 거래대금도 17조 원으로 7월(36조 원)의 절반 아래로 줄었어요.",
+     "source": "The Korea Times (연합뉴스)",
+     "url": "https://koreatimes.co.kr/economy/20261227/korean-stocks-see-record-rally-sharp-reversal-in-2026",
+     "date": "2026-12-27"
+    }
+   ],
+   "중국": [
+    {
+     "title": "中 11월 수출 30.2%↑, 무역흑자 1.16조 달러 기록",
+     "summary": "중국의 11월 수출은 1년 전보다 30.2%, 수입은 41.8% 늘었고 월간 무역흑자는 1,175억 4천만 달러였어요. 1~11월 누적 흑자는 1조 1,600억 달러로 같은 기간 기준 사상 최대예요. 1~11월 반도체 수출액은 112.1% 늘었지만 물량은 3.1% 증가에 그쳐 AI 수요에 따른 가격 효과가 컸어요.",
+     "source": "Reuters (Khaleej Times 게재)",
+     "url": "https://www.khaleejtimes.com/chinas-trade-surplus-hits-record-116-trillion-as-ai-demand-powers-exports",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "中 중앙경제공작회의, 내년 최우선 과제는 '내수 확대'",
+     "summary": "중국 지도부가 연례 중앙경제공작회의에서 2027년 경제 정책의 맨 앞에 내수 확대를 올렸어요. 국제 환경 변화가 국내 경제에 미치는 영향이 커졌다며 경제 발전과 국가 안보를 함께 챙기겠다고 했어요. 구체적인 성장률 목표나 재정 규모는 내년 3월 양회에서 나올 예정이라 그때 다시 확인해 보세요.",
+     "source": "South China Morning Post",
+     "url": "https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "中 11월 산업생산·소매판매 모두 예상 하회",
+     "summary": "중국의 11월 산업생산은 4.6% 늘어 예상(5.0%)에 못 미쳤고, 소매판매도 0.5% 증가에 그쳤어요. 1~11월 고정자산투자는 8.9% 줄었고, 부동산 개발투자는 22.1% 급감했어요. 수출은 강한데 내수와 부동산은 계속 약한 모습이에요.",
+     "source": "investingLive",
+     "url": "https://investinglive.com/news/china-s-november-data-misses-across-the-board-as-property-investment-slumps-22/",
+     "date": "2026-12-15"
+    }
+   ],
+   "일본": [
+    {
+     "title": "엔화 162엔 돌파, 개입 경계 고조",
+     "summary": "엔화가 12월 16일 달러당 162엔을 넘어 약 40년 만의 최저 수준에 다가섰어요. 7월 163엔을 넘었을 땐 미·일이 15조 엔 넘게 공동 개입했는데, 이번엔 가타야마 재무상의 경고가 아직 '말'에 그치고 있어요. 미·일 금리 차가 약 2.75%p로 벌어진 게 엔 약세의 주된 원인이에요.",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
+     "summary": "일본은행이 12월 18일 기준금리를 1.25%에서 1.5%로 올렸어요. 위원 9명 중 2명은 동결을 주장했고, 마이너스 금리를 끝낸 2024년 3월 이후 일곱 번째 인상이에요. 11월 근원 소비자물가(신선식품 제외)가 2.6% 오르는 등 물가 압력이 퍼지고 있다며 추가 인상도 시사했어요.",
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/boj-raises-rates-december-2026/",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "日 2027회계연도 예산 151.66조 엔, 사상 최대",
+     "summary": "일본 내각이 2027회계연도 일반회계 예산을 사상 최대인 151조 6,600억 엔(약 9,360억 달러)으로 확정했어요. 방위비는 50% 가까이 늘어 13조 3,900억 엔이고, 국채 이자 등 국채비는 10.8% 늘어 34조 6,700억 엔이에요. 국채비가 크게 늘어난 건 금리 상승이 정부 재정에도 부담이 되고 있다는 뜻이에요.",
+     "source": "Anadolu Agency",
+     "url": "https://aa.com.tr/en/asia-pacific/japan-approves-record-936b-budget-boosts-defense-spending-by-nearly-50-/4170538",
+     "date": "2026-12-25"
+    }
+   ],
+   "유럽": [
+    {
+     "title": "유로존 12월 PMI 51.3, 6개월 만에 최저",
+     "summary": "유로존 12월 종합 PMI 속보치가 51.3으로 예상(52.0)과 전월(51.9)을 모두 밑돌았어요. 독일·프랑스 수치가 유로존 전체보다 더 부진했고, 프랑스는 3개월 연속 경기가 위축됐어요. 판매가격 상승세는 3개월째 둔화했어요.",
+     "source": "investingLive",
+     "url": "https://investinglive.com/news/eurozone-pmi-disappoints-as-economic-momentum-loses-traction-in-december/",
+     "date": "2026-12-16"
+    },
+    {
+     "title": "ECB, 예금금리 2.75%로 올해 세 번째 인상",
+     "summary": "ECB가 12월 17일 정책금리를 0.25%p 올려 예금금리가 2.75%가 됐어요. 6월·9월에 이은 올해 세 번째 인상이고, 11월 물가상승률은 3.7%로 10월(4.0%)보다 낮아졌어요. 라가르드 총재는 '불확실성의 구름 아래 있다'고 했고, 2월 7일 퇴임 후 파블로 에르난데스 데 코스가 뒤를 이어요.",
+     "source": "Euronews",
+     "url": "https://euronews.com/2026/12/17/lagarde-defends-ecb-rate-hike-but-warns-of-cloud-of-uncertainty",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "영란은행, 예상 깨고 4% 동결…5대 4 박빙",
+     "summary": "영란은행이 12월 17일 기준금리를 4.00%로 동결했는데, 위원 9명 중 4명은 4.25%로 인상을 주장했어요. 11월 이후 에너지 가격이 내려 연속 인상할 근거가 부족하다고 봤지만, 이르면 2월 인상 가능성은 열어뒀어요. 영국 물가는 11월 3.6%였고 2027년 중반 4% 안팎까지 오를 것으로 봤어요.",
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  "asset": {
+   "주식": [
+    {
+     "title": "AI 자금조달 우려에 미 증시 장중 3% 가까이 급락",
+     "summary": "12월 10일 오후 기준 다우는 2.86%, S&P500은 2.67%, 나스닥은 2.79% 떨어졌어요. AI 데이터센터 자금 조달이 어렵다는 소식에 엔비디아가 약 5% 빠졌고, 연준이 내년 추가 인상을 예고한 것도 부담이었어요. 브로드컴(+3%)만 대형 기술주 중 올랐어요.",
+     "source": "Reuters (GV Wire 게재)",
+     "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/",
+     "date": "2026-12-10"
+    },
+    {
+     "title": "마이크론 매출 636억 달러 '사상 최대'에도 시간외 하락",
+     "summary": "마이크론의 회계 1분기 매출은 636억 1천만 달러로 1년 전보다 366% 늘어 예상(621억 6천만 달러)을 넘었고, 다음 분기 매출 전망도 680억 달러를 제시했어요. 2027년 HBM 물량은 이미 다 팔렸다고 밝혔어요. 그래도 주가는 시간외에서 4.3% 내렸고 6월 고점보다 31% 낮아, AI 반도체주에 대한 기대치가 그만큼 높다는 뜻이에요.",
+     "source": "StockAnalysis",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "S&P500, 12월 급락 뒤 반등…연간 8%대 상승",
+     "summary": "S&P500은 12월 15일 6,894.7까지 내려 10월 9일 고점보다 11.74% 빠졌지만, 반도체주 주도로 반등해 12월 24일 7,433.8로 마감했어요. 2025년 말(6,846.6)보다 8.58% 오른 수준이에요. 올해 미국 증시는 AI·반도체주가 오르내림을 모두 이끌었다는 점을 기억해 두세요.",
+     "source": "BabyPips",
+     "url": "https://www.babypips.com/analysis/sp-500-2026-year-end-review",
+     "date": "2026-12-28"
+    }
+   ],
+   "크립토": [
+    {
+     "title": "비트코인 12월 초 사흘 새 27% 폭락, 연저점 4만 832달러",
+     "summary": "비트코인은 12월 초 사흘 동안 약 27% 떨어져 2020년 3월 이후 가장 큰 3일 낙폭을 기록했고, 12월 5일 올해 최저치인 4만 832달러까지 밀렸어요. 연준 금리 인상, 현물 ETF 자금 유출, 스테이블코인 공급 감소, 바이낸스 해킹 여파 등이 겹쳤어요. 12월 18일 기준 사상 최고가(12만 6,199달러)보다 65% 넘게 낮았어요.",
+     "source": "FXStreet",
+     "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "美 비트코인 현물 ETF, 출시 후 첫 연간 순유출",
+     "summary": "미국 비트코인 현물 ETF는 2026년에 74억 5천만 달러가 순유출돼 첫 연간 순유출이 확실해졌어요(12월 24일 기준). 11월 62억 달러로 월간 최대 유출을 기록한 뒤 12월에도 약 17억 달러가 빠져나갔어요. 블랙록 IBIT도 올해 24억 3천만 달러가 유출됐어요.",
+     "source": "Cryptonews",
+     "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
+     "date": "2026-12-26"
+    },
+    {
+     "title": "비트코인 4만 8천 달러대로 연말, 1년 새 45% 하락",
+     "summary": "12월 29일 오전(미 동부시간) 비트코인은 4만 8,206달러로, 한 달 전(5만 9,193달러)보다 18.56%, 1년 전(8만 7,178달러)보다 44.70% 낮았어요. 비트코인 시가총액은 약 1조 3,300억 달러예요. 보유 중이라면 평단가와 비중을 다시 점검해 보세요.",
+     "source": "Fortune",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-29-2026/",
+     "date": "2026-12-29"
+    }
+   ],
+   "부동산": [
+    {
+     "title": "美 11월 기존주택 판매 6.2% 급감, 16년여 만에 최저",
+     "summary": "미국 11월 기존주택 판매가 연율 349만 건으로 한 달 새 6.2%, 1년 새 14.7% 줄었어요. 중위가격은 40만 9,400달러로 1년 전보다 0.1% 내렸어요. 30년 고정 모기지 금리는 평균 7.20%로 1년 전(6.24%)보다 1%p 가까이 높아요.",
+     "source": "NAR(미국부동산중개인협회)",
+     "url": "https://nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "서울 아파트값 4주 연속 하락, 25개 구 중 12곳 마이너스",
+     "summary": "한국부동산원 12월 셋째 주(21일 기준) 조사에서 서울 아파트값은 0.11% 내려 4주 연속 하락했어요. 송파(-0.73%), 강남(-0.46%), 서초(-0.31%)가 크게 떨어졌고 영등포·양천도 하락 전환했어요. 전세는 98주 연속 올랐지만 하락 자치구가 9곳으로 늘었어요.",
+     "source": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261224_0003922707",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "美 집값 상승률 1.9%로 둔화, 실질가치는 17개월째 하락",
+     "summary": "S&P 코탈리티 케이스-실러 전국 주택가격지수가 10월에 1년 전보다 1.9% 올라 9월(2.1%)보다 상승세가 약해졌어요. 물가(3.7%)가 집값보다 빨리 올라 실질 주택가치는 17개월 연속 하락했어요. 시카고(+6.5%)가 가장 많이 올랐고 시애틀(-2.8%)은 내렸어요.",
+     "source": "S&P Dow Jones Indices",
+     "url": "https://www.spglobal.com/spdji/en/index-announcements/article/sp-cotality-case-shiller-index-reports-annual-gains-in-october-2026/",
+     "date": "2026-12-29"
+    }
+   ],
+   "금리·채권": [
+    {
+     "title": "11월 코픽스 3.74%, 2년 11개월 만에 최고",
+     "summary": "11월 신규취급액 기준 코픽스가 3.74%로 0.12%p 올라 석 달 연속 상승했어요. 잔액 기준은 3.38%, 신잔액 기준은 3.02%로 모두 올랐고, 12월 16일부터 은행 변동금리 대출에 반영됐어요. 석 달 누적 상승폭이 0.56%p라 변동금리 대출 이자가 꽤 늘었을 수 있어요.",
+     "source": "SBS Biz",
+     "url": "https://biz.sbs.co.kr/amp/article/20000352906",
+     "date": "2026-12-15"
+    },
+    {
+     "title": "11월 은행 신용대출 금리 6.45%, 가계대출 5.11%",
+     "summary": "한국은행에 따르면 11월 신규 가계대출 금리는 5.11%로 0.09%p 올랐고, 일반신용대출 금리는 6.45%였어요. 반면 주택담보대출 금리는 4.96%로 7개월 만에 소폭(0.02%p) 내렸어요. 신용대출이 있다면 금리 갱신 시점과 대환 가능 여부를 미리 확인해 두세요.",
+     "source": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261229_0003927487",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "美 10년물 국채금리 5.21%로 연말 마감",
+     "summary": "미국 10년물 국채금리가 연말 5.21%로 한 해를 마쳤고, 올해 3.97~5.31% 범위에서 움직이며 2002년 이후 최고 수준을 찍었어요. 2년물은 4.98%로 2024년 4월 이후 가장 높았어요. 30년 고정 모기지 금리도 7.25%로 14주 연속 7%를 넘어, 장기금리가 미국 주식 밸류에이션에 계속 부담이 될 수 있어요.",
+     "source": "Advisor Perspectives",
+     "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
+     "date": "2026-12-31"
+    }
+   ]
+  }
+ }
+}
