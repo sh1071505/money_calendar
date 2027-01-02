@@ -11,8 +11,8 @@
   "generated": "2026-11-01T07:10:00+09:00",
   "headline": "지난달을 2~3문장으로 정리한 총평 (해요체)",
   "fx": {
-    "asOf": "2026-11-02",        // 이번 달 첫 영업일 기준
-    "source": "ECB 기준환율 (Frankfurter)",
+    "asOf": "2026-11-01",        // data/prices.json 의 updated 날짜
+    "source": "앱 시세 데이터 (open.er-api.com)",
     "rates": {"USD": 1361.27, "JPY": 8.6165, "CNY": 203.04, "EUR": 1537.96, "GBP": 1801.46},
     "prev": {"asOf": "2026-10-01", "rates": { ... 지난 리포트의 rates ... }}
   },
@@ -25,8 +25,11 @@
 뉴스 항목: `{"title": "", "summary": "", "source": "매체명", "url": "https://...", "date": "YYYY-MM-DD"}`
 
 ## 환율
-- `https://api.frankfurter.dev/v1/{날짜}?from=EUR&to=KRW,USD,JPY,CNY,GBP` 로 받아 1단위당 원화로 교차 계산한다.
-  (원화/X = rates.KRW / rates.X, EUR은 rates.KRW 그대로) JPY는 1엔당 값(소수 4자리)으로 저장한다.
+- 저장소의 `data/prices.json` 에 있는 `fx` 값을 쓴다 (GitHub Actions가 매일 갱신, 이미 1단위당 원화라 계산 불필요).
+  USD·CNY·EUR·GBP는 소수 2자리, JPY는 1엔당 값(소수 4자리)으로 저장한다. `asOf`는 `updated`의 날짜.
+- `updated`가 3일 넘게 지났거나 통화가 빠져 있으면 리투아니아 중앙은행의 ECB 고시 페이지를 WebFetch로 받아 교차 계산한다.
+  `https://www.lb.lt/en/daily-euro-foreign-exchange-reference-rates-published-by-the-european-central-bank`
+  (원화/X = KRW / X, EUR은 KRW 그대로) 이때 `asOf`는 고시일, `source`는 "ECB 기준환율 (리투아니아 중앙은행)".
 - `prev`는 직전 리포트 파일의 `fx.rates`와 `fx.asOf`를 그대로 쓴다.
 
 ## 뉴스
